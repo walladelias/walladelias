@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm Elias, a deesign engineer based in Sweden.
 
 <!--
 **walladelias/walladelias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
